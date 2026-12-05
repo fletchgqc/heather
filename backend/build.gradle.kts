@@ -1,6 +1,6 @@
 plugins {
-	kotlin("jvm") version "2.4.21"
-	kotlin("plugin.spring") version "2.4.21"
+	kotlin("jvm") version "2.5.0"
+	kotlin("plugin.spring") version "2.5.0"
 	id("org.springframework.boot") version "4.2.0"
 	id("io.spring.dependency-management") version "1.1.7"
 	id("io.gitlab.arturbosch.detekt") version "1.23.8"
@@ -28,7 +28,7 @@ dependencies {
 	testImplementation("org.springframework.boot:spring-boot-starter-webmvc-test")
 	testImplementation("org.jetbrains.kotlin:kotlin-test-junit5")
 	testImplementation("io.kotest:kotest-assertions-core-jvm:6.2.7")
-	testImplementation("io.mockk:mockk:1.14.12")
+	testImplementation("io.mockk:mockk:1.14.13")
 	testImplementation("com.ninja-squad:springmockk:5.0.1")
 	testImplementation("com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:2.23.0")
 
