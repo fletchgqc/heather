@@ -4,7 +4,7 @@ plugins {
 	id("org.springframework.boot") version "4.2.0"
 	id("io.spring.dependency-management") version "1.1.7"
 	id("io.gitlab.arturbosch.detekt") version "1.23.8"
-	id("com.google.cloud.tools.jib") version "3.5.4"
+	id("com.google.cloud.tools.jib") version "3.5.5"
 	id("org.springdoc.openapi-gradle-plugin") version "2.1.0"
 }
 
